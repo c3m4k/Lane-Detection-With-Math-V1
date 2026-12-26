@@ -4,7 +4,7 @@
 
 **Unity’de bir hedef seç, aracın oraya nasıl gittiğini izle.** V2, yönlü bir yol haritasında rota hesaplar, ön kamerayla şeridi izler ve sanal LiDAR ile önündeki boşluğu ölçer. Otomatik park açıksa güzergâh üzerindeki uygun bir cebe girip durabilir.
 
-[Proje sayfası](docs/index.html) · [Teknik rehber (PDF)](docs/V2.pdf) · [Mimari](docs/Mimari.svg) · [Ayrıntılı kurulum](TEKNIK.md) · [Testler](#testler)
+[Canlı site](https://c3m4k.github.io/SelfDrivingSystem-V2/) · [Teknik rehber (PDF)](docs/V2.pdf) · [Mimari](docs/Mimari.svg) · [Ayrıntılı kurulum](TEKNIK.md) · [Testler](#testler)
 
 > Bu proje bir simülasyon çalışmasıdır. Araç konumu, yönü ve hızı Unity fiziğinden gelir. Gerçek araç üzerinde doğrulanmamıştır.
 
@@ -51,7 +51,7 @@ Windows üzerinde **Unity 2022.3.62f3**, Visual Studio 2022 C++ araçları, CMak
 | [Kuzey](docs/northPark.csv) | 167,1 m | North P1 | 0 |
 | [Şehir rotası](docs/cityTrip.csv) | 366,0 m | GPS hedefi | 0 |
 
-Bu tablo arşivlenmiş dört koşuyu gösterir. [Zaman çizelgesini](docs/Testler.html) incelemek için dosyayı yerel tarayıcıda aç. Haritadaki diğer araçlar ilk görüntüdeki konumlarında sabittir.
+Bu tablo arşivlenmiş dört koşuyu gösterir. [Zaman çizelgesini](https://c3m4k.github.io/SelfDrivingSystem-V2/Testler.html) incelemek için bağlantıyı aç. Haritadaki diğer araçlar ilk görüntüdeki konumlarında sabittir.
 
 ## Testler
 
@@ -70,4 +70,4 @@ Rapor `TestRuns/<oturum>/Rapor.html` dosyasına yazılır. Son yarım kalan topl
 - Tek yatay LiDAR düzlemi bazı alçak veya yüksek engelleri kaçırabilir.
 - Şehir trafiği önceden belirlenmiş bir çevrim izler. Trafik ışığına göre karar verme, yaya davranışı, geri park ve otomatik parktan çıkış desteklenmez.
 
-[İnteraktif teknik rehber](docs/V2.html) · [Test başlatıcısı](TamTest.py) · [Raporlama](TestReport.py)
+[İnteraktif teknik rehber](https://c3m4k.github.io/SelfDrivingSystem-V2/V2.html) · [Test başlatıcısı](TamTest.py) · [Raporlama](TestReport.py)
