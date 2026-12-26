@@ -1,0 +1,9 @@
+build/
+out/
+.vs/
+*.pt
+*.pth
+*.exe
+*.obj
+*.pdb
+*.user

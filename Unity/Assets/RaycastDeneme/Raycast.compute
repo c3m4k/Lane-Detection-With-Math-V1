@@ -1,0 +1,57 @@
+#pragma max_recursion_depth 1
+
+struct RaycastResult
+{
+    float3 hitPoint;
+    float hitDistance;
+    int isHit;
+};
+
+RWStructuredBuffer<RaycastResult> _Results;
+float _MaxDistance;
+
+struct RayPayload
+{
+    float hitDistance;
+    float3 hitPoint;
+};
+
+[shader("raygeneration")]
+void LidarRayGeneration()
+{
+    uint3 rayIndex = DispatchRaysIndex();
+    
+    // Işın bilgilerini Unity bizim yerimize hazırlar
+    RayDesc ray;
+    ray.Origin = WorldRayOrigin();
+    ray.Direction = WorldRayDirection();
+    ray.TMin = 0.001;
+    ray.TMax = _MaxDistance;
+
+    RayPayload payload;
+    payload.hitDistance = _MaxDistance;
+    payload.hitPoint = float3(0, 0, 0);
+
+    // Sahne taranıyor (Donanımsal RTX Hızlandırması)
+    TraceRay(RaytracingAccelerationStructure, RAY_FLAG_CULL_BACK_FACING_TRIANGLES, 0xFF, 0, 1, 0, ray, payload);
+
+    RaycastResult result;
+    result.hitDistance = payload.hitDistance;
+    result.hitPoint = payload.hitPoint;
+    result.isHit = (payload.hitDistance < _MaxDistance) ? 1 : 0;
+
+    _Results[rayIndex.x] = result;
+}
+
+[shader("closesthit")]
+void LidarClosestHit(inout RayPayload payload, IntersectionAttributes attribs)
+{
+    payload.hitDistance = RayTCurrent();
+    payload.hitPoint = WorldRayOrigin() + WorldRayDirection() * RayTCurrent();
+}
+
+[shader("miss")]
+void LidarMiss(inout RayPayload payload)
+{
+    payload.hitDistance = _MaxDistance;
+}
