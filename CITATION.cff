@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software and retain the attribution required by LICENSE."
+type: software
+title: "SelfDrivingSystem V2"
+authors:
+  - family-names: "Akkaş"
+    given-names: "Cem Niyazi"
+repository-code: "https://github.com/c3m4k/SelfDrivingSystem-V2"
+url: "https://c3m4k.github.io/SelfDrivingSystem-V2/"
+license-url: "https://github.com/c3m4k/SelfDrivingSystem-V2/blob/main/LICENSE"

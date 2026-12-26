@@ -1,0 +1,64 @@
+SelfDrivingSystem V2 — Atıf ve Ticari Olmayan Kullanım Lisansı
+Sürüm 1.0
+
+Telif hakkı © 2026 Cem Niyazi Akkaş (@c3m4k)
+Proje: https://github.com/c3m4k/SelfDrivingSystem-V2
+
+1. Kapsam
+
+Bu lisans, depodaki kaynak kodu, belgeler, internet sitesi ve örnek sürüş
+kayıtları üzerinde Cem Niyazi Akkaş (@c3m4k) tarafından lisanslanabilen hakları kapsar.
+Üçüncü taraf yazılımlar, modeller, görseller ve Unity varlıkları kendi lisans
+koşullarına tabidir. Bu metin onlar üzerinde ek hak vermez.
+
+2. Ticari olmayan kullanım
+
+Aşağıdaki atıf ve izin koşullarına uymak kaydıyla, kapsamdaki çalışmayı
+dünya genelinde, ücretsiz olarak, ticari olmayan amaçlarla kullanabilir,
+inceleyebilir, çalıştırabilir, kopyalayabilir, değiştirebilir, sergileyebilir
+ve kaynak veya derlenmiş biçimde paylaşabilirsiniz. Kişisel öğrenme,
+ticari olmayan eğitim ve bağımsız araştırma bu kapsama örnektir.
+
+3. Atıf
+
+Çalışmayı veya bir bölümünü kullandığınız projede şu bilgileri okunabilir
+biçimde belirtin:
+
+    SelfDrivingSystem V2 — Cem Niyazi Akkaş (@c3m4k)
+    https://github.com/c3m4k/SelfDrivingSystem-V2
+
+Atfı proje README dosyasına, uygulamanın Hakkında veya Katkılar bölümüne,
+yayının kaynakçasına, video açıklamasına veya eşdeğer bir yere ekleyin.
+Dağıtım veya kamuya sunum halinde atıf, ilgili kullanıcı veya izleyicinin
+erişebileceği bir yerde olmalıdır. Özel kullanımda yerel kopyadaki bu
+bildirimi korumak yeterlidir. Aynı bilgileri içeren eşdeğer atıf kabul edilir.
+
+Kopyaları veya değiştirilmiş sürümleri dağıtırken bu lisans metnini ve
+mevcut telif bildirimlerini koruyun. Değişikliklerinizi açıkça belirtin.
+Özgün çalışmanın bu koşullarını kaldıramaz, başkalarına bu koşullardan
+daha geniş haklar veremezsiniz. Atıf, yazarın sizi veya çalışmanızı
+desteklediği anlamına gelmez.
+
+4. Ticari kullanım için önceden yazılı izin
+
+Ticari avantaj veya gelir elde etmeye yönelik her kullanım için, kullanıma
+başlamadan önce Cem Niyazi Akkaş (@c3m4k) tarafından açıkça verilmiş yazılı izin gerekir.
+Buna ücretli ürün veya hizmetlere entegrasyon, müşteri adına ücretli iş,
+reklam geliri sağlayan içerik ve bir işletmenin ticari faaliyetlerinde
+dahili kullanım dahildir. Ürünün son kullanıcıya ücretsiz sunulması tek
+başına kullanımı ticari olmayan hale getirmez.
+
+İzin talebi: https://github.com/c3m4k/SelfDrivingSystem-V2/issues/new?template=ticari-izin.md
+
+İzin istemek, atıf yapmak veya yanıt almamak ticari kullanım hakkı vermez.
+İzin yalnızca yazılı onayda belirtilen kapsam için geçerlidir. Yazılı
+onayda aksi açıkça belirtilmedikçe atıf yükümlülüğü devam eder.
+
+5. Sınırlar
+
+Çalışma simülasyon amaçlıdır ve olduğu gibi sunulur. Gerçek araçlarda
+kullanım için test edildiğine veya güvenli olduğuna dair garanti verilmez.
+Uygulanabilir hukukun izin verdiği ölçüde yazar herhangi bir garanti vermez
+ve kullanımdan doğan zararlardan sorumlu tutulamaz. Kanundan doğan ve
+sözleşmeyle sınırlanamayan haklar saklıdır. Açıkça verilmeyen haklar
+saklıdır.
