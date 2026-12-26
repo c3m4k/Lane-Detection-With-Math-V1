@@ -1,7 +1,64 @@
-<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>V2 · Şehir testleri</title>
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SelfDrivingSystem V2 Sürüş Testleri | Cem Niyazi Akkaş</title>
+<meta name="description" content="Cem Niyazi Akkaş’ın Unity simülasyonunda üç otomatik park manevrasını ve bir şehir rotasını harita, hız grafikleri ve LiDAR kayıtlarıyla inceleyin.">
+<meta name="author" content="Cem Niyazi Akkaş">
+<link rel="canonical" href="https://c3m4k.github.io/SelfDrivingSystem-V2/Testler.html">
+<meta property="og:title" content="SelfDrivingSystem V2 Sürüş Testleri | Cem Niyazi Akkaş">
+<meta property="og:description" content="Cem Niyazi Akkaş’ın Unity simülasyonunda üç otomatik park manevrasını ve bir şehir rotasını harita, hız grafikleri ve LiDAR kayıtlarıyla inceleyin.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://c3m4k.github.io/SelfDrivingSystem-V2/Testler.html">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:image" content="https://c3m4k.github.io/SelfDrivingSystem-V2/Harita.png">
+<meta property="og:image:alt" content="SelfDrivingSystem V2 şehir haritasında kavşaklar ve park cepleri">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://c3m4k.github.io/SelfDrivingSystem-V2/#author",
+      "name": "Cem Niyazi Akkaş",
+      "alternateName": "c3m4k",
+      "sameAs": "https://github.com/c3m4k"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://c3m4k.github.io/SelfDrivingSystem-V2/#software",
+      "name": "SelfDrivingSystem V2",
+      "author": {
+        "@id": "https://c3m4k.github.io/SelfDrivingSystem-V2/#author"
+      },
+      "url": "https://c3m4k.github.io/SelfDrivingSystem-V2/",
+      "codeRepository": "https://github.com/c3m4k/SelfDrivingSystem-V2",
+      "programmingLanguage": [
+        "C++",
+        "C#",
+        "Python"
+      ],
+      "runtimePlatform": "Unity 2022.3.62f3",
+      "license": "https://github.com/c3m4k/SelfDrivingSystem-V2/blob/main/LICENSE",
+      "description": "Cem Niyazi Akkaş’ın Unity ve C++ ile geliştirdiği SelfDrivingSystem V2, şerit takibi, LiDAR ile frenleme ve otomatik parkı dört şehir sürüşünde gösteriyor."
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://c3m4k.github.io/SelfDrivingSystem-V2/Testler.html#page",
+      "url": "https://c3m4k.github.io/SelfDrivingSystem-V2/Testler.html",
+      "name": "SelfDrivingSystem V2 Sürüş Testleri | Cem Niyazi Akkaş",
+      "headline": "SelfDrivingSystem V2 Sürüş Testleri | Cem Niyazi Akkaş",
+      "description": "Cem Niyazi Akkaş’ın Unity simülasyonunda üç otomatik park manevrasını ve bir şehir rotasını harita, hız grafikleri ve LiDAR kayıtlarıyla inceleyin.",
+      "inLanguage": "tr",
+      "author": {
+        "@id": "https://c3m4k.github.io/SelfDrivingSystem-V2/#author"
+      },
+      "about": {
+        "@id": "https://c3m4k.github.io/SelfDrivingSystem-V2/#software"
+      },
+      "image": "https://c3m4k.github.io/SelfDrivingSystem-V2/Harita.png"
+    }
+  ]
+}</script>
 <style>body{background:#f4f6f7;color:#1a3141;font:16px/1.5 Segoe UI,sans-serif;max-width:1100px;margin:30px auto;padding:0 3%}h1{font-size:clamp(24px,4vw,38px);margin:.25em 0}b,a{color:#036459}button{background:white;color:inherit;border:1px solid #ccd6d9;padding:9px 15px;border-radius:6px;margin:3px;font:inherit;cursor:pointer}button.active{background:#13594e;color:white}section{background:white;padding:18px;border-radius:10px;margin:18px 0}svg{width:100%;display:block}input{width:99%;accent-color:#147465}#status{font-variant-numeric:tabular-nums}small{color:#496076}table{width:100%;border-collapse:collapse}th,td{padding:9px;text-align:right;border-bottom:1px solid #d2dcdf;white-space:nowrap}th:first-child,td:first-child{text-align:left}</style>
-<body><b>SELFDRIVINGSYSTEM V2 · SAMPLESCENE</b>
-<h1>Şehirde trafik ve park</h1>
+</head><body><a href="./">← SelfDrivingSystem V2</a> · Cem Niyazi Akkaş
+<h1>Şehirde trafik ve otomatik park testleri</h1>
 <p>Bir koşu seçin ve zaman çubuğunu sürükleyin. Mavi iz gerçek sürüş kaydını gösterir. Harita, sahnenin başlangıç görüntüsüdür. Diğer araçların konumları bu görüntüde sabittir.</p>
 <nav id="buttons"></nav><section>
 <div id="summary"></div><svg viewBox="0 0 1440 810"><image href="Harita.png" width="1440" height="810"/>

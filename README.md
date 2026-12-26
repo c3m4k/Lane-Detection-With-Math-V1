@@ -2,6 +2,8 @@
 
 # SelfDrivingSystem V2
 
+**[Cem Niyazi Akkaş](https://github.com/c3m4k)** tarafından geliştirilen [SelfDrivingSystem V2](https://c3m4k.github.io/SelfDrivingSystem-V2/), Unity ve C++ tabanlı bir otonom sürüş simülasyonudur.
+
 [![Lisans · Atıf ve ticari olmayan kullanım](docs/lisans.svg)](LICENSE) · [Ticari izin iste](https://github.com/c3m4k/SelfDrivingSystem-V2/issues/new?template=ticari-izin.md)
 
 **Unity’de bir hedef seç, aracın oraya nasıl gittiğini izle.** V2, yönlü bir yol haritasında rota hesaplar, ön kamerayla şeridi izler ve sanal LiDAR ile önündeki boşluğu ölçer. Otomatik park açıksa güzergâh üzerindeki uygun bir cebe girip durabilir.
