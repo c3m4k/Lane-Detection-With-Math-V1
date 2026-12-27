@@ -1,16 +1,16 @@
 #pragma once
 // Mutex shared with Unity. Inference always runs on a private snapshot.
-struct V2Bus {
+struct ControlBus {
     HANDLE gate = OpenMutexA(SYNCHRONIZE | MUTEX_MODIFY_STATE, FALSE, "SelfDriveGate_V2");
     unsigned char *pixels, *data;
     float* gps;
     unsigned frame=0, epoch=0;
     bool newRoute=false;
-    V2Bus(void* image,void* control,void* route):
+    ControlBus(void* image,void* control,void* route):
         pixels((unsigned char*)image),data((unsigned char*)control),gps((float*)route) {
         if (!gate) throw std::runtime_error("Unity V2 gate unavailable");
     }
-    ~V2Bus(){ CloseHandle(gate); }
+    ~ControlBus(){ CloseHandle(gate); }
     struct Lock {
         HANDLE h;
         Lock(HANDLE m):h(m){

@@ -566,7 +566,7 @@ void close_shared_mem(SharedMemHandle& h) {
     h.mapping = nullptr;
 }
 
-#include "V2Bus.hpp"
+#include "ControlBus.hpp"
 #include "LaneFit.hpp"
 #include "RouteGuide.hpp"
 int main() {
@@ -604,7 +604,7 @@ int main() {
         }
         cout << "Shared memory baglantilari hazir." << endl;
 
-        V2Bus bus(imageShm.view, controlShm.view, gpsShm.view);
+        ControlBus bus(imageShm.view, controlShm.view, gpsShm.view);
         cv::Mat img_view(HEIGHT, WIDTH, CV_8UC3);
         float ctrl_ptr[6]{};
         std::array<float, GPS_SIZE/4> route{};

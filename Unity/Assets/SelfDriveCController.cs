@@ -83,8 +83,7 @@ public class SelfDriveCController : MonoBehaviour
         catch (System.Threading.AbandonedMutexException) { return true; }
     }
 
-    [Header("V2 Traffic")]
-    public TrafficScenario scenario;
+    [Header("City Traffic")]
     public GameObject trafficModel;
     public bool autoPark;
     public GameObject streetTree,streetBench;
@@ -93,7 +92,6 @@ public class SelfDriveCController : MonoBehaviour
     [Range(0,10)] public int cityCarCount=6;
     public CityNetwork City {get;private set;}
     public bool trafficHUD=true;
-    public TrafficDemo Demo {get;private set;}
     public TrafficPilot Pilot {get;private set;}
 
     void Start()
@@ -128,8 +126,7 @@ public class SelfDriveCController : MonoBehaviour
             gpsAccessor.Write(0,0f);
             controlAccessor.Write(Version,2);
             epoch=Guid.NewGuid().GetHashCode() & 0x3fffffff;
-            if(scenario!=TrafficScenario.Off) StartDemo(scenario);
-            else if(cityEnabled)City=new CityNetwork(this);
+            if(cityEnabled)City=new CityNetwork(this);
         } finally { gate.ReleaseMutex(); }
     }
 
@@ -155,7 +152,6 @@ public class SelfDriveCController : MonoBehaviour
     void FixedUpdate()
     {
         City?.Step();
-        Demo?.Step();
         if(Pilot!=null) Pilot.Step(desiredSteering,manualCController);
         float aim=Pilot==null?desiredSteering:Pilot.Steering;
         currentSteering=Mathf.SmoothDamp(currentSteering,aim,ref steeringVelocity,steeringSmoothTime);
@@ -230,19 +226,6 @@ public class SelfDriveCController : MonoBehaviour
         } finally { gate.ReleaseMutex(); }
     }
 
-    public int Contacts {get;private set;}
-    void OnCollisionEnter(Collision hit){Contacts++;}
-    public void StartDemo(TrafficScenario choice){
-        Contacts=0;
-        Demo?.Close();
-        scenario=choice;
-        autoPark=choice>=TrafficScenario.ParkFree;
-        Demo=new TrafficDemo(this,choice);
-        currentSteering=steeringVelocity=desiredSteering=0;
-        manualCController.StopNow();
-        Pilot.Reset();
-    }
-
     void OnGUI(){
         if(!trafficHUD || Pilot==null || Application.isBatchMode) return;
         string range=Pilot.Gap<80 ? $"  {Pilot.Gap:F1} m / {Pilot.Wanted:F1} m" : "";
@@ -258,21 +241,21 @@ public class SelfDriveCController : MonoBehaviour
         City?.StartTraffic();
         manualCController.StopNow();
         desiredSteering=0;
-        if(!Enter(500)){ enabled=false; Debug.LogError("V2 mutex timeout"); return; }
+        if(!Enter(500)){ enabled=false; Debug.LogError("Control mutex timeout"); return; }
         try {
             controlAccessor.Write(ResponseId,0);
             controlAccessor.Write(FrameId,0);
             controlAccessor.Write(RouteId,++epoch);
             gpsAccessor.Write(OFFSET_GPSLEN,0f);
             if(points==null || points.Length==0 || points.Length>1000){
-                Debug.LogError("V2: GPS rota uzunlugu 1-1000 olmali."); return;
+                Debug.LogError("GPS rota uzunlugu 1-1000 olmali."); return;
             }
             float[] flat=new float[4*points.Length];
             for(int i=0;i<points.Length;i++) Array.Copy(points[i],0,flat,i*4,4);
             gpsAccessor.WriteArray(OFFSET_GPSDATA,flat,0,flat.Length);
             gpsAccessor.Write(4,(float)points.Length);
             gpsAccessor.Write(OFFSET_GPSLEN,1f);
-            Debug.Log("V2 GPS: "+points.Length);
+            Debug.Log("GPS: "+points.Length);
         } finally { gate.ReleaseMutex(); }
     }
 

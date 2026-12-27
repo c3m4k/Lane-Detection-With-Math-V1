@@ -8543,37 +8543,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1925551414}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &433165442
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 433165443}
-  m_Layer: 0
-  m_Name: Raycast_ReferansNokta
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &433165443
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 433165442}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.006, y: 1.02, z: -0.05}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 6471187985414488352}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &437064121
 GameObject:
   m_ObjectHideFlags: 0
@@ -43424,152 +43393,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1925551414}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &2144630810
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2144630812}
-  - component: {fileID: 2144630811}
-  m_Layer: 0
-  m_Name: Pathfinder
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &2144630811
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2144630810}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dd94401bd0c64e340842cada4d9b124b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  vehicleTransform: {fileID: 422919516}
-  testTargetCoordinates: {x: 70.7, y: 0, z: 195.5}
-  calculatedPath:
-  - {fileID: 1762291029}
-  - {fileID: 1574514493}
-  - {fileID: 1257534980}
-  - {fileID: 607110643}
-  - {fileID: 307549806}
-  - {fileID: 1110090268}
-  - {fileID: 2141336311}
-  - {fileID: 1592591386}
-  - {fileID: 511302370}
-  - {fileID: 941662884}
-  - {fileID: 255183730}
-  - {fileID: 541837505}
-  - {fileID: 679023727}
-  - {fileID: 297390650}
-  - {fileID: 1574350663}
-  - {fileID: 799335379}
-  - {fileID: 64443870}
-  - {fileID: 848287121}
-  - {fileID: 437064122}
-  - {fileID: 1590490016}
-  - {fileID: 1537455332}
-  - {fileID: 352106860}
-  - {fileID: 983528282}
-  - {fileID: 1697314407}
-  - {fileID: 463116629}
-  - {fileID: 723168625}
-  - {fileID: 1043032615}
-  - {fileID: 981056724}
-  - {fileID: 346671641}
-  - {fileID: 498854826}
-  - {fileID: 1027678959}
-  - {fileID: 830597355}
-  - {fileID: 186924412}
-  - {fileID: 1782140028}
-  - {fileID: 1640865845}
-  - {fileID: 792902591}
-  - {fileID: 280901704}
-  - {fileID: 692344682}
-  - {fileID: 796669886}
-  - {fileID: 785527357}
-  - {fileID: 1808421168}
-  - {fileID: 216091633}
-  - {fileID: 626298741}
-  - {fileID: 1518595018}
-  navigationLogs:
-  - "=== GPS ROTA HESABI BA\u015ELADI (Toplam Waypoint: 44) ==="
-  - "[BA\u015ELANGI\xC7] Node_eda7 noktas\u0131ndan rotaya girildi."
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_82d1"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_8100"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_50ba"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_65be"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_ea48"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_6fe3"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_47c3"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_76db"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_b701"
-  - "\u26A0\uFE0F [KAV\u015EAK B\u0130LD\u0130R\u0130M\u0130] -> D\xFC\u011F\xFCm:
-    Node_c028 | Yol Say\u0131s\u0131: 2 | MANEVRA: SA\u011EA D\xD6N\xDC\u015E (43,4\xB0)"
-  - "\u21AA\uFE0F [V\u0130RAJ] -> D\xFC\u011F\xFCm: Node_9931 | MANEVRA: SA\u011EA
-    D\xD6N\xDC\u015E (44,5\xB0)"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_7931"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_4234"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_99f1"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_1d65"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_9160"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_f3b8"
-  - "\u26A0\uFE0F [KAV\u015EAK B\u0130LD\u0130R\u0130M\u0130] -> D\xFC\u011F\xFCm:
-    Node_d588 | Yol Say\u0131s\u0131: 3 | MANEVRA: SOLA D\xD6N\xDC\u015E (-45,3\xB0)"
-  - "\u21AA\uFE0F [V\u0130RAJ] -> D\xFC\u011F\xFCm: Node_b202 | MANEVRA: SOLA D\xD6N\xDC\u015E
-    (-44,5\xB0)"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_3040"
-  - "\u26A0\uFE0F [KAV\u015EAK B\u0130LD\u0130R\u0130M\u0130] -> D\xFC\u011F\xFCm:
-    Node_6a74 | Yol Say\u0131s\u0131: 3 | MANEVRA: SA\u011EA D\xD6N\xDC\u015E (45,4\xB0)"
-  - "\u21AA\uFE0F [V\u0130RAJ] -> D\xFC\u011F\xFCm: Node_4d81 | MANEVRA: SA\u011EA
-    D\xD6N\xDC\u015E (44,0\xB0)"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_97d0"
-  - "\u26A0\uFE0F [KAV\u015EAK B\u0130LD\u0130R\u0130M\u0130] -> D\xFC\u011F\xFCm:
-    Node_5f1f | Yol Say\u0131s\u0131: 2 | MANEVRA: D\xDCZ DEVAM ET (-0,2\xB0)"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_f182"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_9803"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_8a40"
-  - "\u26A0\uFE0F [KAV\u015EAK B\u0130LD\u0130R\u0130M\u0130] -> D\xFC\u011F\xFCm:
-    Node_652f | Yol Say\u0131s\u0131: 2 | MANEVRA: SOLA D\xD6N\xDC\u015E (-46,2\xB0)"
-  - "\u21AA\uFE0F [V\u0130RAJ] -> D\xFC\u011F\xFCm: Node_32e2 | MANEVRA: SOLA D\xD6N\xDC\u015E
-    (-41,9\xB0)"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_cada"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_ebf7"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_ece3"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_a427"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_7590"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_8832"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_bbc7"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_387f"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_a43c"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_b471"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_25f6"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_4c4f"
-  - "\u2B07\uFE0F [D\xDCZ YOL] -> D\xFC\u011F\xFCm: Node_8612"
-  - "[HEDEF] Node_8b14 noktas\u0131nda rotaya var\u0131ld\u0131."
---- !u!4 &2144630812
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2144630810}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -70.32905, y: -62.699905, z: 78.00007}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2145780278
 GameObject:
   m_ObjectHideFlags: 0
@@ -47901,7 +47724,6 @@ GameObject:
   - component: {fileID: 6471187985414488354}
   - component: {fileID: 6471187985414488353}
   - component: {fileID: 6471187985414488356}
-  - component: {fileID: 6471187985414488357}
   m_Layer: 0
   m_Name: car_9
   m_TagString: Untagged
@@ -48130,7 +47952,6 @@ Transform:
   - {fileID: 557919783}
   - {fileID: 1144085396}
   - {fileID: 1036536028}
-  - {fileID: 433165443}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 333, z: 0}
 --- !u!114 &6471187985414488353
@@ -48234,7 +48055,6 @@ MonoBehaviour:
   maxAngle: 45
   maxPower: 500
   GPS_DestinationPosition: {x: 70.7, y: 0, z: 195.5}
-  scenario: 0
   trafficModel: {fileID: 5946325472549919205, guid: 1fa81430463ac1749aacf788a8f27dc6, type: 3}
   autoPark: 1
   streetTree: {fileID: 290663368481716228, guid: 28a69432604101f4e8b2e93b7d82201d, type: 3}
@@ -48243,24 +48063,6 @@ MonoBehaviour:
   parkingZone: 1
   cityCarCount: 6
   trafficHUD: 1
---- !u!114 &6471187985414488357
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5946325473047370650}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 584c4c0b3edf5c942b9c24c6daaa913f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  lidarSensorObject: {fileID: 433165443}
-  rayCount: 512
-  maxDistance: 50
-  collisionLayer:
-    serializedVersion: 2
-    m_Bits: 4294967295
 --- !u!1001 &6517405264412730934
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -50180,7 +49982,6 @@ SceneRoots:
   - {fileID: 1652068235}
   - {fileID: 1851774934}
   - {fileID: 1925551414}
-  - {fileID: 2144630812}
   - {fileID: 422919516}
   - {fileID: 52502973}
   - {fileID: 276833643}

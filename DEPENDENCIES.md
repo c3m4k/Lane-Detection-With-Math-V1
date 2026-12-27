@@ -1,6 +1,6 @@
 # Sahneyi yeniden kurma
 
-Bu depo V2 uygulama kodunu, sahne tanımını, proje ayarlarını ve siteyi içerir. Unity Asset Store paketleri ve TorchScript ağırlıkları ayrı edinilir. Simülasyonu çalıştırmadan önce aşağıdaki başvuruları tamamla. Belgeler ve kayıtlı sürüşler bu bağımlılıklar olmadan açılır.
+Bu depo Lane Detection With Math V1 uygulama kodunu, sahne tanımını, proje ayarlarını ve siteyi içerir. Unity Asset Store paketleri ve TorchScript ağırlıkları ayrı edinilir. Simülasyonu çalıştırmadan önce aşağıdaki başvuruları tamamla. Belgeler ve kayıtlı sürüşler bu bağımlılıklar olmadan açılır.
 
 ## Görüntü modeli
 

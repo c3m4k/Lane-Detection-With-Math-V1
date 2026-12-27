@@ -1,6 +1,6 @@
 ---
 name: Ticari kullanım izni / Commercial permission
-about: SelfDrivingSystem V2 için yazılı izin isteyin / Request written permission
+about: Lane Detection With Math V1 için yazılı izin isteyin / Request written permission
 title: "[İzin / Permission] "
 ---
 

@@ -118,7 +118,7 @@ public sealed class CityNetwork {
             var target=new Vector3(i==0?lo+16.5f:hi-5.6f,.06f,z-4.0f);
             var o=new GameObject(zone+" P"+(i+1));o.transform.SetParent(root);
             o.transform.SetPositionAndRotation(target,Quaternion.Euler(0,90,0));
-            var bay=o.AddComponent<V2ParkingBay>();bay.zone=zone;bay.lateralOffset=2.91f;
+            var bay=o.AddComponent<ParkingBay>();bay.zone=zone;bay.lateralOffset=2.91f;
             for(int side=-1;side<=1;side+=2)
                 Box("Stall",target+new Vector3(side*3,.009f,.23f),new Vector3(.1f,.01f,2.19f),Color.white);
             Box("Stall",target+new Vector3(0,.009f,1.32f),new Vector3(6,.01f,.1f),Color.white);
@@ -134,7 +134,7 @@ public sealed class CityNetwork {
         // visible at their original location when only the transform is moved.
         int cleared=0;
         foreach(var pole in Object.FindObjectsByType<Transform>(FindObjectsSortMode.None)){
-            if(!V2ParkingBay.IsLampRoot(pole) || pole.gameObject.scene!=root.gameObject.scene)continue;
+            if(!ParkingBay.IsLampRoot(pole) || pole.gameObject.scene!=root.gameObject.scene)continue;
             var p=pole.position;
             if(p.x<lo-.35f || p.x>hi+.35f || Mathf.Abs(p.y-.06f)>1.5f ||
                p.z<z-5.35f || p.z>z-1.65f)continue;

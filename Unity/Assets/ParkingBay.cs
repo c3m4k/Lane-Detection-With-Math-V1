@@ -2,9 +2,9 @@ using System.Collections.Generic;
 using UnityEngine;
 
 // Transform at bay centre; forward points along the road. Positive offset is right.
-public class V2ParkingBay : MonoBehaviour
+public class ParkingBay : MonoBehaviour
 {
-    public static readonly List<V2ParkingBay> All=new List<V2ParkingBay>();
+    public static readonly List<ParkingBay> All=new List<ParkingBay>();
     public CityZone zone;
     public float lateralOffset=3.6f;
     void OnEnable(){if(!All.Contains(this)) All.Add(this);}

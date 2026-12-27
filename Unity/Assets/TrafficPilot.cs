@@ -13,7 +13,7 @@ public sealed class TrafficPilot
     public int Returns=>laser.Count;
     public int ObservedBays {get;private set;}
     public int OccupiedBays {get;private set;}
-    V2ParkingBay bay;
+    ParkingBay bay;
     bool entering,parked,abort;
     float stopped;
     Vector3[] road;
@@ -54,7 +54,7 @@ public sealed class TrafficPilot
     public string Mode {get;private set;}
     public string ParkingStatus {get;private set;}
     public bool Parked=>parked;
-    public V2ParkingBay Selected=>bay;
+    public ParkingBay Selected=>bay;
     public TrafficPilot(SelfDriveCController car,Rigidbody rb){ego=car;t=car.transform;body=rb;Reset();}
     public void Reset(){
         previous=100;Lead=0;lastTime=-1;
@@ -65,7 +65,7 @@ public sealed class TrafficPilot
     bool Obstructed(Vector3 ground,Quaternion rot,Vector3 half){
         return laser.First(ground,rot,half.x,half.z)<90;
     }
-    bool Free(V2ParkingBay b){
+    bool Free(ParkingBay b){
         if(Obstructed(b.transform.position,b.transform.rotation,new Vector3(1.23f,0.50f,3))){
             OccupiedBays++;return false;
         }
@@ -77,9 +77,9 @@ public sealed class TrafficPilot
         if(visible>=8)ObservedBays++;
         return visible>=8;
     }
-    const float Approach=V2ParkingBay.Approach;
-    Vector3 PathPoint(V2ParkingBay b,float z)=>b.transform.TransformPoint(b.EntryLocal(z));
-    bool ClearEntry(V2ParkingBay b,float z){
+    const float Approach=ParkingBay.Approach;
+    Vector3 PathPoint(ParkingBay b,float z)=>b.transform.TransformPoint(b.EntryLocal(z));
+    bool ClearEntry(ParkingBay b,float z){
         for(float k=Mathf.Max(z,-Approach);k<0;k+=1){
             var point=PathPoint(b,k);
             var rot=Quaternion.LookRotation(PathPoint(b,k+0.3f)-point);
@@ -94,8 +94,8 @@ public sealed class TrafficPilot
         if(!entering){
             bay=null;
             float nearest=42;
-            foreach(var b in V2ParkingBay.All){
-                if(!b || (ego.Demo==null && ego.parkingZone!=CityZone.Any && b.zone!=ego.parkingZone) || Vector3.Dot(t.forward,b.transform.forward)<0.87f)continue;
+            foreach(var b in ParkingBay.All){
+                if(!b || (ego.parkingZone!=CityZone.Any && b.zone!=ego.parkingZone) || Vector3.Dot(t.forward,b.transform.forward)<0.87f)continue;
                 var local=b.transform.InverseTransformPoint(t.position);
                 if(Mathf.Abs(local.y)>1 || Mathf.Abs(local.x+b.lateralOffset)>1.1f ||
                     -local.z>nearest || -local.z<Approach-1)continue;

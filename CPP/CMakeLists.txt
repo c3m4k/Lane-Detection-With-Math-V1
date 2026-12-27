@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.18 FATAL_ERROR)
-project(yolop_arge)
+project(LaneDetectionWithMathV1)
 
 # C++ Standardını Belirle (LibTorch için C++17 şarttır)
 set(CMAKE_CXX_STANDARD 17)
@@ -13,7 +13,7 @@ find_package(Torch REQUIRED)
 include_directories(${OpenCV_INCLUDE_DIRS})
 include_directories(${TORCH_INCLUDE_DIRS})
 
-add_executable(yolop_arge main.cpp)
+add_executable(lane_detection main.cpp)
 
 # Windows (MSVC) Derleyicisi İçin Gerekli Torch Bayrakları
 if(MSVC)
@@ -21,7 +21,7 @@ if(MSVC)
 endif()
 
 # Kütüphaneleri Projeye Bağla
-target_link_libraries(yolop_arge PRIVATE ${OpenCV_LIBS} ${TORCH_LIBRARIES})
+target_link_libraries(lane_detection PRIVATE ${OpenCV_LIBS} ${TORCH_LIBRARIES})
 
 # ==========================================
 # LIBTORCH DLL DOSYALARINI OTOMATİK KOPYALAMA
@@ -30,10 +30,10 @@ if(MSVC)
     # LibTorch dizinindeki tüm .dll dosyalarını bul ve çıktı klasörüne kopyala
     file(GLOB TORCH_DLLS "${TORCH_INSTALL_PREFIX}/lib/*.dll")
     
-    add_custom_command(TARGET yolop_arge POST_BUILD
+    add_custom_command(TARGET lane_detection POST_BUILD
         COMMAND ${CMAKE_COMMAND} -E copy_if_newer
         ${TORCH_DLLS}
-        $<TARGET_FILE_DIR:yolop_arge>
+        $<TARGET_FILE_DIR:lane_detection>
     )
     message(STATUS "LibTorch DLL add.")
 endif()
